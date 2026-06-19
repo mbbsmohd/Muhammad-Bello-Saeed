@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammad Bello Saeed | Portfolio CV</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* LOADER */
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.loading-text{
+    margin-bottom:20px;
+    font-size:25px;
+    color:#38bdf8;
+}
+
+.progress-container{
+    width:300px;
+    height:15px;
+    background:#333;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#00f5ff,#00ff88);
+    transition:.2s;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00f5ff;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(-45deg,#0f172a,#1e293b,#0284c7,#0ea5e9);
+    background-size:400% 400%;
+    animation:gradient 12s ease infinite;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero-content h1{
+    font-size:4rem;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    margin-top:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#00f5ff;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* SECTIONS */
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#00f5ff;
+}
+
+/* CARDS */
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00f5ff;
+}
+
+/* SKILLS */
+
+.skill{
+    margin-bottom:20px;
+}
+
+.skill-name{
+    margin-bottom:8px;
+}
+
+.skill-bar{
+    height:12px;
+    background:#444;
+    border-radius:20px;
+}
+
+.skill-fill{
+    height:100%;
+    border-radius:20px;
+    background:linear-gradient(90deg,#00f5ff,#00ff88);
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+}
+
+/* ANIMATION */
+
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all 1s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.5rem;
+}
+
+nav ul{
+    flex-wrap:wrap;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div id="loader">
+<h2 class="loading-text">Loading Portfolio...</h2>
+<div class="progress-container">
+<div class="progress-bar" id="progress"></div>
+</div>
+</div>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Muhammad Bello Saeed</h1>
+<p>Business Administration Graduate</p>
+<p>Professional Portfolio & CV</p>
+<a href="#about" class="btn">Explore CV</a>
+</div>
+</section>
+
+<section id="about" class="hidden">
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+Motivated and dedicated graduate from Yobe State University with strong
+skills in administration, communication, customer service, and computer
+operations. Passionate about contributing to organizational success through
+innovation, teamwork, and professional excellence.
+</p>
+</div>
+
+</section>
+
+<section id="education" class="hidden">
+<h2 class="section-title">Education</h2>
+
+<div class="card">
+<h3>Yobe State University</h3>
+<p>B.Sc Business Administration</p>
+</div>
+
+<div class="card">
+<h3>Government Secondary School</h3>
+<p>Senior Secondary School Certificate</p>
+</div>
+
+<div class="card">
+<h3>Elkhanamy Maidugu Primary School</h3>
+<p>First School Leaving Certificate</p>
+</div>
+
+</section>
+
+<section id="experience" class="hidden">
+<h2 class="section-title">Experience</h2>
+
+<div class="card">
+<h3>Administrative Assistant</h3>
+<p>Office administration, records management and reporting.</p>
+</div>
+
+<div class="card">
+<h3>Customer Service Representative</h3>
+<p>Customer support and communication management.</p>
+</div>
+
+<div class="card">
+<h3>Computer Operator</h3>
+<p>Data entry, online registration and document processing.</p>
+</div>
+
+</section>
+
+<section id="skills" class="hidden">
+<h2 class="section-title">Skills</h2>
+
+<div class="skill">
+<div class="skill-name">Microsoft Office</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:95%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Business Administration</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:90%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Communication</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:92%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Leadership</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:88%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Customer Service</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:93%"></div>
+</div>
+</div>
+
+</section>
+
+<section id="contact" class="contact hidden">
+<h2 class="section-title">Contact</h2>
+
+<div class="card">
+<p>📧 Msaeedbigkid@gmail.com</p>
+<p>📱 +234 802 585 9524</p>
+<p>📍 Fika LGA, Yobe State, Nigeria</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Muhammad Bello Saeed | Professional Portfolio</p>
+</footer>
+
+<script>
+
+// Loading Progress Bar
+
+let progress = document.getElementById("progress");
+let width = 0;
+
+let interval = setInterval(() => {
+
+if(width >= 100){
+clearInterval(interval);
+
+document.getElementById("loader").style.display="none";
+
+}else{
+width++;
+progress.style.width = width + "%";
+}
+
+},20);
+
+// Scroll Animation
+
+const observer = new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+
+});
+
+});
+
+document.querySelectorAll(".hidden").forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
